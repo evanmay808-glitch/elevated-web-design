@@ -54,7 +54,7 @@ export const PORTFOLIO = [
     blurb: "A sharp booking-ready site for a modern barbershop.",
   },
   {
-    title: "Waste Not Mont Not",
+    title: "The Emporium",
     tag: "Sustainability",
     url: "https://wastenotmontnot.vercel.app/",
     blurb: "Clean, mission-led design for a zero-waste initiative.",
